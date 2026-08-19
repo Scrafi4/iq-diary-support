@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Поддержка — iQ-Дневник</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #f5f7fb;
+      color: #1f2937;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 560px;
+
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 20px;
+      padding: 40px;
+
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.06);
+    }
+
+    .logo {
+      width: 56px;
+      height: 56px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      margin-bottom: 24px;
+
+      border-radius: 16px;
+      background: #111827;
+      color: white;
+
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -1px;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: 30px;
+      line-height: 1.2;
+      letter-spacing: -0.6px;
+    }
+
+    .subtitle {
+      margin: 0 0 32px;
+      color: #6b7280;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .support-box {
+      padding: 20px;
+      border-radius: 14px;
+      background: #f9fafb;
+    }
+
+    .support-label {
+      margin-bottom: 8px;
+
+      color: #6b7280;
+      font-size: 13px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .email {
+      color: #111827;
+      font-size: 18px;
+      font-weight: 600;
+      text-decoration: none;
+      word-break: break-word;
+    }
+
+    .email:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      margin-top: 28px;
+      color: #9ca3af;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 28px;
+      }
+
+      h1 {
+        font-size: 26px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="card">
+
+    <div class="logo">iQ</div>
+
+    <h1>Поддержка iQ-Дневник</h1>
+
+    <p class="subtitle">
+      Если у вас возникли вопросы, проблемы с работой приложения
+      или вам нужна помощь с аккаунтом, напишите нам.
+    </p>
+
+    <div class="support-box">
+      <div class="support-label">Электронная почта</div>
+
+      <a
+        class="email"
+        href="mailto:team@iq-portal.ru"
+      >
+        team@iq-portal.ru
+      </a>
+    </div>
+
+    <div class="footer">
+      Мы постараемся ответить как можно скорее.
+    </div>
+
+  </main>
+</body>
+</html>
